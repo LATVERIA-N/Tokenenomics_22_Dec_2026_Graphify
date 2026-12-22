@@ -1,0 +1,19 @@
+{
+  "0": "order_service.py",
+  "1": "auth_routes.py",
+  "2": "security.py",
+  "3": "models.py",
+  "4": "models.py",
+  "5": "product_routes.py",
+  "6": "CLAUDE.md",
+  "7": "order_routes.py",
+  "8": "my_orders",
+  "9": "EmailClient",
+  "10": "auth/__init__.py",
+  "11": "db/__init__.py",
+  "12": "app/__init__.py",
+  "13": "notifications/__init__.py",
+  "14": "repositories/__init__.py",
+  "15": "services/__init__.py",
+  "16": "utils/__init__.py"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "graphify-knowledge-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js explorer for a Graphify knowledge graph of a synthetic Python project",
+  "scripts": {
+    "graph": "cd .. && python scripts/build_knowledge.py",
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "d3-force": "^3.0.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

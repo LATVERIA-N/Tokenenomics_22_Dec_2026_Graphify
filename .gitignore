@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Graphify cache (graph.json, GRAPH_REPORT.md and graph.html are committed)
+shopapi/graphify-out/cache/
+
+# Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,170 @@
+{
+  "app/__init__.py": {
+    "mtime": 1797937764.813598,
+    "seen": 1797937775.9573681,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/api/__init__.py": {
+    "mtime": 1797937764.8235097,
+    "seen": 1797937775.9573796,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/api/auth_routes.py": {
+    "mtime": 1797938013.1548035,
+    "seen": 1797938026.8265357,
+    "ast_hash": "650adce29e111eb4346016be0f560fb7",
+    "semantic_hash": ""
+  },
+  "app/api/order_routes.py": {
+    "mtime": 1797937907.3812304,
+    "seen": 1797937964.1737974,
+    "ast_hash": "55df65ffbc607410469f4d2f16bbebda",
+    "semantic_hash": ""
+  },
+  "app/api/product_routes.py": {
+    "mtime": 1797937757.337179,
+    "seen": 1797937775.957391,
+    "ast_hash": "e12c609058be64050292bddb04c2a433",
+    "semantic_hash": ""
+  },
+  "app/auth/__init__.py": {
+    "mtime": 1797937764.8185055,
+    "seen": 1797937775.957394,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/auth/dependencies.py": {
+    "mtime": 1797937756.9718072,
+    "seen": 1797937775.9573965,
+    "ast_hash": "8fee2bdad924501b196ab62be705bb67",
+    "semantic_hash": ""
+  },
+  "app/auth/security.py": {
+    "mtime": 1797937756.8639255,
+    "seen": 1797937775.9573994,
+    "ast_hash": "ac1ebb141d20c16795792eb5a38cef16",
+    "semantic_hash": ""
+  },
+  "app/auth/service.py": {
+    "mtime": 1797937756.914528,
+    "seen": 1797937775.9574018,
+    "ast_hash": "e54a3f3efd67bfe95bba4ae6622ba084",
+    "semantic_hash": ""
+  },
+  "app/config.py": {
+    "mtime": 1797937756.4259455,
+    "seen": 1797937775.9574044,
+    "ast_hash": "f0488d55ade6d21f4a08e1cdb86dbf76",
+    "semantic_hash": ""
+  },
+  "app/db/__init__.py": {
+    "mtime": 1797937764.8165083,
+    "seen": 1797937775.9574075,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/db/models.py": {
+    "mtime": 1797937756.5591373,
+    "seen": 1797937775.95741,
+    "ast_hash": "d78cf3d4d50fd6101feadcb1fcc9a4a1",
+    "semantic_hash": ""
+  },
+  "app/db/session.py": {
+    "mtime": 1797937756.5029953,
+    "seen": 1797937775.9574122,
+    "ast_hash": "2b0977a59e8727a30fa4f546866e0fad",
+    "semantic_hash": ""
+  },
+  "app/main.py": {
+    "mtime": 1797937757.4383433,
+    "seen": 1797937775.957415,
+    "ast_hash": "7b5f43e3d899936e590326c0e5971dc9",
+    "semantic_hash": ""
+  },
+  "app/notifications/__init__.py": {
+    "mtime": 1797937764.8215127,
+    "seen": 1797937775.9574175,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/notifications/email_client.py": {
+    "mtime": 1797937757.1572607,
+    "seen": 1797937775.95742,
+    "ast_hash": "d32681d7b1d6962b6a7baadb98dbe757",
+    "semantic_hash": ""
+  },
+  "app/repositories/__init__.py": {
+    "mtime": 1797937764.8175075,
+    "seen": 1797937775.9574223,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/repositories/base.py": {
+    "mtime": 1797937756.6183348,
+    "seen": 1797937775.9574246,
+    "ast_hash": "268f4389b41827b886727746a224b0e2",
+    "semantic_hash": ""
+  },
+  "app/repositories/order_repo.py": {
+    "mtime": 1797937756.8037305,
+    "seen": 1797937775.9574268,
+    "ast_hash": "c5ff11991e0cf15e72f809f21e4ddfe1",
+    "semantic_hash": ""
+  },
+  "app/repositories/product_repo.py": {
+    "mtime": 1797937756.738604,
+    "seen": 1797937775.957429,
+    "ast_hash": "2c6f07c30266f063eb24fa323b1ad3a4",
+    "semantic_hash": ""
+  },
+  "app/repositories/user_repo.py": {
+    "mtime": 1797937756.6755328,
+    "seen": 1797937775.9574313,
+    "ast_hash": "e98c5f6d08665d26f13811e35e125ad1",
+    "semantic_hash": ""
+  },
+  "app/services/__init__.py": {
+    "mtime": 1797937764.8195052,
+    "seen": 1797937775.9574335,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/services/order_service.py": {
+    "mtime": 1797937757.1011713,
+    "seen": 1797937775.9574363,
+    "ast_hash": "83b7056183ef02bec7037b1df865205f",
+    "semantic_hash": ""
+  },
+  "app/services/payment_gateway.py": {
+    "mtime": 1797937757.0403023,
+    "seen": 1797937775.9574385,
+    "ast_hash": "3522d76df37c39a5781a52f5725243bd",
+    "semantic_hash": ""
+  },
+  "app/utils/__init__.py": {
+    "mtime": 1797937764.8225067,
+    "seen": 1797937775.9574406,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/utils/logging.py": {
+    "mtime": 1797937757.213727,
+    "seen": 1797937775.9574425,
+    "ast_hash": "0320754abc689c0fd228a28f0e0c85e0",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1797937866.1636026,
+    "seen": 1797937964.173782,
+    "ast_hash": "104cbdc432771ce3d7cf9cc7a4166b69",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797937866.154601,
+    "seen": 1797937964.1738315,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": ""
+  }
+}
